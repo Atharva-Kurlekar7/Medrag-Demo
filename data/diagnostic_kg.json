@@ -1,0 +1,187 @@
+{
+  "tiers": {
+    "L1": [
+      {
+        "id": "immune_metabolic_neuro",
+        "name": "Immune, Metabolic, and Neurologic Conditions"
+      }
+    ],
+    "L2": [
+      {
+        "id": "allergic_airway_disorders",
+        "name": "Allergic and Airway Disorders",
+        "parent": "immune_metabolic_neuro"
+      },
+      {
+        "id": "acute_metabolic_abdominal_disorders",
+        "name": "Acute Metabolic and Abdominal Disorders",
+        "parent": "immune_metabolic_neuro"
+      },
+      {
+        "id": "acute_headache_infectious_disorders",
+        "name": "Acute Headache and Infectious Disorders",
+        "parent": "immune_metabolic_neuro"
+      }
+    ],
+    "L3": [
+      {
+        "id": "anaphylaxis",
+        "name": "Anaphylaxis",
+        "parent": "allergic_airway_disorders",
+        "summary": "A severe allergic reaction with rapid onset involving airway, skin, or circulation."
+      },
+      {
+        "id": "asthma_exacerbation",
+        "name": "Asthma Exacerbation",
+        "parent": "allergic_airway_disorders",
+        "summary": "An acute worsening of asthma causing wheeze and respiratory symptoms without systemic allergic collapse."
+      },
+      {
+        "id": "diabetic_ketoacidosis",
+        "name": "Diabetic Ketoacidosis",
+        "parent": "acute_metabolic_abdominal_disorders",
+        "summary": "A hyperglycemic metabolic emergency with dehydration and ketone production."
+      },
+      {
+        "id": "gastroenteritis",
+        "name": "Gastroenteritis",
+        "parent": "acute_metabolic_abdominal_disorders",
+        "summary": "An acute gastrointestinal illness often causing vomiting, diarrhea, and dehydration."
+      },
+      {
+        "id": "bacterial_meningitis",
+        "name": "Bacterial Meningitis",
+        "parent": "acute_headache_infectious_disorders",
+        "summary": "A life-threatening central nervous system infection presenting with meningeal signs."
+      },
+      {
+        "id": "migraine",
+        "name": "Migraine",
+        "parent": "acute_headache_infectious_disorders",
+        "summary": "A recurrent primary headache disorder with photophobia, nausea, and typical prior episodes."
+      }
+    ],
+    "L4": [
+      {
+        "id": "m1",
+        "type": "feature",
+        "text": "wheezing",
+        "diseases": ["anaphylaxis", "asthma_exacerbation"]
+      },
+      {
+        "id": "m2",
+        "type": "feature",
+        "text": "shortness of breath",
+        "diseases": ["anaphylaxis", "asthma_exacerbation"]
+      },
+      {
+        "id": "m3",
+        "type": "feature",
+        "text": "hives",
+        "diseases": ["anaphylaxis"]
+      },
+      {
+        "id": "m4",
+        "type": "feature",
+        "text": "lip swelling",
+        "diseases": ["anaphylaxis"]
+      },
+      {
+        "id": "m5",
+        "type": "difference",
+        "text": "hypotension after allergen exposure strongly favors anaphylaxis over asthma exacerbation",
+        "diseases": ["anaphylaxis"]
+      },
+      {
+        "id": "m6",
+        "type": "difference",
+        "text": "absence of rash and stable blood pressure favor asthma exacerbation over anaphylaxis",
+        "diseases": ["asthma_exacerbation"]
+      },
+      {
+        "id": "m7",
+        "type": "feature",
+        "text": "abdominal pain",
+        "diseases": ["diabetic_ketoacidosis", "gastroenteritis"]
+      },
+      {
+        "id": "m8",
+        "type": "feature",
+        "text": "vomiting",
+        "diseases": ["diabetic_ketoacidosis", "gastroenteritis"]
+      },
+      {
+        "id": "m9",
+        "type": "feature",
+        "text": "polyuria",
+        "diseases": ["diabetic_ketoacidosis"]
+      },
+      {
+        "id": "m10",
+        "type": "feature",
+        "text": "polydipsia",
+        "diseases": ["diabetic_ketoacidosis"]
+      },
+      {
+        "id": "m11",
+        "type": "feature",
+        "text": "fruity breath",
+        "diseases": ["diabetic_ketoacidosis"]
+      },
+      {
+        "id": "m12",
+        "type": "feature",
+        "text": "diarrhea",
+        "diseases": ["gastroenteritis"]
+      },
+      {
+        "id": "m13",
+        "type": "difference",
+        "text": "marked hyperglycemia with polyuria and fruity breath favors diabetic ketoacidosis over gastroenteritis",
+        "diseases": ["diabetic_ketoacidosis"]
+      },
+      {
+        "id": "m14",
+        "type": "difference",
+        "text": "diarrhea and sick contact without hyperglycemia favor gastroenteritis over diabetic ketoacidosis",
+        "diseases": ["gastroenteritis"]
+      },
+      {
+        "id": "m15",
+        "type": "feature",
+        "text": "headache",
+        "diseases": ["bacterial_meningitis", "migraine"]
+      },
+      {
+        "id": "m16",
+        "type": "feature",
+        "text": "photophobia",
+        "diseases": ["bacterial_meningitis", "migraine"]
+      },
+      {
+        "id": "m17",
+        "type": "feature",
+        "text": "fever",
+        "diseases": ["bacterial_meningitis"]
+      },
+      {
+        "id": "m18",
+        "type": "feature",
+        "text": "neck stiffness",
+        "diseases": ["bacterial_meningitis"]
+      },
+      {
+        "id": "m19",
+        "type": "difference",
+        "text": "fever and neck stiffness strongly favor bacterial meningitis over migraine",
+        "diseases": ["bacterial_meningitis"]
+      },
+      {
+        "id": "m20",
+        "type": "difference",
+        "text": "recurrent similar unilateral headaches without fever favor migraine over meningitis",
+        "diseases": ["migraine"]
+      }
+    ]
+  }
+}

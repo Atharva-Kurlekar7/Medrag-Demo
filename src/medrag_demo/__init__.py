@@ -1,0 +1,1 @@
+"""Mini MedRAG demo package."""

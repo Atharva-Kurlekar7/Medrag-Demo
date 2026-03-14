@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ehr-1",
+    "title": "Anaphylaxis emergency case",
+    "source": "Demo EHR notes",
+    "disease": "anaphylaxis",
+    "text": "Patient developed wheezing, diffuse hives, lip swelling, hypotension, and shortness of breath shortly after eating peanuts. Symptoms progressed quickly over minutes. Immediate intramuscular epinephrine is the first-line treatment."
+  },
+  {
+    "id": "ehr-2",
+    "title": "Asthma exacerbation case",
+    "source": "Demo EHR notes",
+    "disease": "asthma_exacerbation",
+    "text": "Patient has wheezing, chest tightness, cough, and shortness of breath after exercise and running out of inhalers. No rash, no facial swelling, and blood pressure is stable. Bronchodilator therapy is central to treatment."
+  },
+  {
+    "id": "ehr-3",
+    "title": "Diabetic ketoacidosis case",
+    "source": "Demo EHR notes",
+    "disease": "diabetic_ketoacidosis",
+    "text": "Patient presents with nausea, vomiting, abdominal pain, dehydration, polyuria, polydipsia, fruity breath, and deep rapid breathing. Serum glucose is markedly elevated. Initial management begins with 0.9% normal saline."
+  },
+  {
+    "id": "ehr-4",
+    "title": "Gastroenteritis case",
+    "source": "Demo EHR notes",
+    "disease": "gastroenteritis",
+    "text": "Patient presents with nausea, vomiting, diarrhea, abdominal cramps, and mild dehydration after sick contact. There is no polyuria, no fruity breath, and no severe hyperglycemia. Treatment is mainly hydration and supportive care."
+  },
+  {
+    "id": "ehr-5",
+    "title": "Bacterial meningitis case",
+    "source": "Demo EHR notes",
+    "disease": "bacterial_meningitis",
+    "text": "Patient has fever, severe headache, neck stiffness, photophobia, and altered mental status. Bacterial meningitis requires urgent empiric intravenous antibiotics such as ceftriaxone plus vancomycin."
+  },
+  {
+    "id": "ehr-6",
+    "title": "Migraine case",
+    "source": "Demo EHR notes",
+    "disease": "migraine",
+    "text": "Patient has recurrent unilateral throbbing headache with photophobia, phonophobia, and nausea. There is no neck stiffness and no fever. Episodes are similar to prior migraines."
+  }
+]

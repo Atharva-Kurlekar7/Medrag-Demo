@@ -1,0 +1,38 @@
+[
+  {
+    "id": "q1",
+    "question": "A patient develops wheezing, hives, lip swelling, and hypotension within minutes of eating peanuts. What is the most likely diagnosis?",
+    "options": {
+      "A": "Anaphylaxis",
+      "B": "Asthma exacerbation",
+      "C": "Migraine",
+      "D": "Gastroenteritis"
+    },
+    "answer": "A",
+    "explanation": "Rapid allergic symptoms with hypotension and hives strongly suggest anaphylaxis."
+  },
+  {
+    "id": "q2",
+    "question": "A patient has abdominal pain, vomiting, polyuria, polydipsia, fruity breath, and severe hyperglycemia. What is the most likely diagnosis?",
+    "options": {
+      "A": "Gastroenteritis",
+      "B": "Diabetic ketoacidosis",
+      "C": "Migraine",
+      "D": "Asthma exacerbation"
+    },
+    "answer": "B",
+    "explanation": "Polyuria, polydipsia, fruity breath, and hyperglycemia point to diabetic ketoacidosis."
+  },
+  {
+    "id": "q3",
+    "question": "A patient has severe headache, fever, neck stiffness, and photophobia. What diagnosis is more likely?",
+    "options": {
+      "A": "Migraine",
+      "B": "Bacterial meningitis",
+      "C": "Asthma exacerbation",
+      "D": "Gastroenteritis"
+    },
+    "answer": "B",
+    "explanation": "Fever and neck stiffness are key discriminators favoring bacterial meningitis over migraine."
+  }
+]
